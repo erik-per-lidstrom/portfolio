@@ -1,0 +1,56 @@
+⚙️ JavaScript Requirements
+
+You must include
+at least 4 of the following JavaScript features:
+
+🧠 Core Logic & DOM
+
+Use variables, functions, conditionals, and loops meaningfully in your code.
+Use query selectors to access and manipulate elements in the DOM.
+Use event listeners (e.g. click, submit, scroll, mouseover) to respond to user actions.
+
+💡 Suggested Features (choose several)
+
+Dark / Light mode toggle – Save preference in localStorage.
+
+Interactive navigation – Mobile menu toggle, sticky nav, or highlight active section on scroll.
+
+Dynamic “Projects” section – Store project data in a JS array and render it dynamically using loops.
+
+Form validation – Validate contact form input before submission (e.g. name, email format).
+
+Scroll animations – Reveal sections smoothly as you scroll down.
+
+Theme or color switcher – Let users pick from different color themes using buttons or dropdowns.
+
+Back to top button – Appears when scrolling down, scrolls smoothly to top.
+
+Typing effect / rotating text – A JS-driven animation for hero text or tagline.
+
+🧱 Technical Requirements
+
+Your project should:
+
+Use at least one JS file (e.g. script.js) linked to your HTML.
+Be modular and clean — avoid huge blocks of code; use functions.
+Use meaningful variable and function names.
+Include comments explaining key logic.
+
+💾 Bonus (Optional)
+
+Push your skills even further:
+
+Load project data from a JSON file or external API (e.g. GitHub API to show repos).
+Add form submission simulation (log data or show “Message sent!” feedback).
+Include animations using JS (not just CSS).
+
+🖥 Git & GitHub
+
+Create a new branch in your existing portfolio repo (e.g. js-upgrade).
+Commit and push regularly.
+Write clear commit messages that describe your changes (e.g. “added dark mode toggle”).
+
+📌 Submission
+
+Push all code to your GitHub repository.
+Ensure your site works in the browser.
