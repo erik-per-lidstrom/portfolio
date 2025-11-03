@@ -16,6 +16,16 @@
   --font-family: "Funnel Sans", sans-serif;
 }
 
+.darkmode {
+  --bx1: #c4c4ee40;
+  --bx2: #fffcfc4d;
+  --bg: #0b0f14;
+  --bg-nav: #3d3d3d;
+  --bg-nav-hover: #828282;
+  --text-color: #ffffff;
+  --border-color: #ffffff;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --bx1: #c4c4ee40;

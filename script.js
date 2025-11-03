@@ -37,12 +37,44 @@ for (const item in aboutme) {
     about.append(pskill);
   }
 }
+// dark mode toggle
+let darkmode = localStorage.getItem("darkmode");
 
+if (darkmode === "active") {
+  enabaledarkmode();
+}
+
+const toggleSwitch = document.getElementById("darkModeToggle");
+
+toggleSwitch.addEventListener("click", Switchthem);
+
+function Switchthem() {
+  let darkmode = localStorage.getItem("darkmode");
+  darkmode !== "active" ? enabaledarkmode() : disebaledarkmode();
+}
+function enabaledarkmode() {
+  document.body.classList.add("darkmode");
+  localStorage.setItem("darkmode", "active");
+}
+function disebaledarkmode() {
+  document.body.classList.remove("darkmode");
+  localStorage.setItem("darkmode", null);
+}
+// back to top button
 function Backtop() {
   globalThis.scrollTo({ top: 0, left: 0, behavior: "smooth" });
 }
 backBTN.addEventListener("click", Backtop);
 
+document.addEventListener("scroll", () => {
+  if (globalThis.scrollY > 300) {
+    backBTN.style.display = "block";
+  } else {
+    backBTN.style.display = "none";
+  }
+});
+
+// form submission
 form.addEventListener("submit", logSubmit);
 function logSubmit(event) {
   const formname = document.getElementById("name").value;
