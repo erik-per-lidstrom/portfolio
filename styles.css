@@ -96,11 +96,12 @@ body {
 }
 
 header {
-  position: sticky;
+  position: fixed;
   top: 0;
   width: 100%;
   background-color: var(--bg-nav);
   padding: 1rem;
+  z-index: 1000;
 }
 
 header nav ul {
@@ -120,6 +121,16 @@ header nav a {
 
 header nav a:hover {
   background-color: var(--bg-nav-hover);
+}
+#darkModeToggle {
+  position: fixed;
+  top: 4rem;
+  left: 1rem;
+}
+#backToTop {
+  position: fixed;
+  bottom: 4rem;
+  right: 4rem;
 }
 .hero {
   text-align: center;
@@ -158,6 +169,14 @@ header nav a:hover {
   border-radius: var(--border-radius);
   margin-top: 0.5rem;
 }
+.box-project video {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--border-radius);
+  margin-top: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
 .box-project a {
   display: inline-block;
   margin-top: 0.5rem;
@@ -167,11 +186,6 @@ header nav a:hover {
 }
 .box-project a:hover {
   text-decoration: underline;
-}
-#backToTop {
-  position: fixed;
-  bottom: 4rem;
-  right: 4rem;
 }
 main {
   width: 90%;
