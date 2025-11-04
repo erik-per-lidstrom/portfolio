@@ -126,11 +126,25 @@ header nav a:hover {
   position: fixed;
   top: 4rem;
   left: 1rem;
+  width: 4rem;
+  height: 4rem;
+  background: var(--bg-nav);
+}
+#darkModeToggle img {
+  width: 3rem;
+  height: 3rem;
 }
 #backToTop {
   position: fixed;
   bottom: 4rem;
   right: 4rem;
+  width: 4rem;
+  height: 4rem;
+  background: var(--bg-nav);
+}
+#backToTop img {
+  width: 4rem;
+  height: 4rem;
 }
 .hero {
   text-align: center;
